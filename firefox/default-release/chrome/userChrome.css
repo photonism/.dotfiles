@@ -11,7 +11,7 @@ in Sidebery Settings
 - add the following stylesheet:
 
 ```
-#root.root {--general-border-radius: 8px;}
+#root.root {--general-border-radius: 16px;}
 #root.root {--bottom-bar-height: 32px;}
 #root.root {--general-margin: 0px;}
 #root.root {--bookmarks-bookmark-height: 32px;}
@@ -43,8 +43,13 @@ Chatbot - Ctrl + Shift + X
 Sidebery - Ctrl + E
 */
 #sidebar-box #sidebar-header,
+#sidebar-box #sidebar-panel-header,
 #webextpanels-window #sidebar-panel-header {
 	display: none !important;
+}
+
+#sidebar {
+	border-radius: var(--border-radius-medium) var(--border-radius-medium) 0 0 !important;
 }
 
 #sidebar-splitter {
