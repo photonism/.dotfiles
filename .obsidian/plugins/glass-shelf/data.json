@@ -2,7 +2,7 @@
   "glassLevel": 5,
   "showPath": false,
   "webTint": true,
-  "miniBar": true,
+  "miniBar": false,
   "popupOpaque": false,
   "sideAcrylic": false,
   "refraction": true,
