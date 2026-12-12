@@ -49,6 +49,20 @@ return {
           enabled = true,
           backend = 'zellij',
         },
+        tools = {
+          antigravity = {
+            cmd = { 'agy' },
+            is_proc = '\\<agy\\>',
+            url = 'https://antigravity.google/docs/cli-overview',
+            resume = { '--continue' },
+            continue = { '--continue' },
+            format = function(text)
+              require('sidekick.text').transform(text, function(str)
+                return str:find '[^%w/_%.%-]' and ('"' .. str .. '"') or str
+              end, 'SidekickLocFile')
+            end,
+          },
+        },
       },
     },
 
@@ -127,11 +141,11 @@ return {
         desc = 'Prompt',
       },
       {
-        '<leader>ao',
+        '<leader>ag',
         function()
-          require('sidekick.cli').toggle { name = 'opencode', focus = true }
+          require('sidekick.cli').toggle { name = 'antigravity', focus = true }
         end,
-        desc = 'OpenCode',
+        desc = 'Antigravity',
       },
     },
   },
