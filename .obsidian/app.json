@@ -3,5 +3,11 @@
   "showLineNumber": true,
   "spellcheck": false,
   "readableLineLength": false,
-  "vimMode": true
+  "vimMode": true,
+  "pdfExportSettings": {
+    "pageSize": "A4",
+    "landscape": false,
+    "margin": "0",
+    "downscalePercent": 60
+  }
 }

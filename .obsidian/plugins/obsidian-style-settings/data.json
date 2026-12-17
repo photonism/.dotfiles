@@ -1,4 +1,11 @@
 {
-  "baseline-style@@background-primary@@light": "#FFFFFF",
-  "baseline-style@@background-secondary@@light": "#FFFFFF"
+  "baseline-style@@table-width": "table-width-fit",
+  "silverglass@@sg-equalizer-enabled": false,
+  "com-github-birneee-obsidian-adwaita@@adwaita-window-button-minimize-hide": true,
+  "com-github-birneee-obsidian-adwaita@@adwaita-window-button-maximize-hide": true,
+  "com-github-birneee-obsidian-adwaita@@adwaita-tabs": "adwaita-tabs-never",
+  "com-github-birneee-obsidian-adwaita@@adwaita-mod": "adwaita-mod-always",
+  "com-github-birneee-obsidian-adwaita@@adwaita-colors": "adwaita-colors-always",
+  "com-github-birneee-obsidian-adwaita@@adwaita-font": "adwaita-font-always",
+  "com-github-birneee-obsidian-adwaita@@adwaita-icon": "adwaita-icons-always"
 }
